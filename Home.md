@@ -26,5 +26,6 @@ I don't know if i'm going to have some extra time to continue working on this on
 **Roadmap : **
 - image sequence : by right clicking on a file, you can tell qconvert via the menu it's part of an image sequence and it will collect them through the conversion
 - support for extra encoding : extend abilities to dnxhd hr, prores, and probably quicktime animation
+- preset support for these formats (write your own preset, and find them in the right-click menu)
 
 Hoping this could be useful for some people out there ! don't hesitate to report bugs... you can also take a look at my website : [samytichadou.tumblr.com](samytichadou.tumblr.com) or [gumroad page](https://gumroad.com/tonton_)
