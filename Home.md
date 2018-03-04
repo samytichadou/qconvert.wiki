@@ -19,6 +19,9 @@ Here's a little walkthrough :
 Now you have a qconvert menu when you right click on a file anyway on your windows environment !
 This menu allows you to transcode, uninstall and setup the conversion parameters again (like in the qconvert setup process)
 
+IMPORTANT : a ffmpeg path has to be set (by right click menu, or through the setup process) for qconvert to work, as it relies entirely through the great ffmpeg library ! 
+If you doesn't have it on your computer, here's a [link to their download page](https://www.ffmpeg.org/download.html)
+
 I don't know if i'm going to have some extra time to continue working on this one, but here's a little roadmap.
 **Roadmap : **
 - image sequence : by right clicking on a file, you can tell qconvert via the menu it's part of an image sequence and it will collect them through the conversion
