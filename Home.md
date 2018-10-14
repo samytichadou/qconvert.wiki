@@ -28,4 +28,4 @@ I don't know if i'm going to have some extra time to continue working on this on
 - support for extra encoding : extend abilities to dnxhd hr, prores, and probably quicktime animation
 - preset support for these formats (write your own preset, and find them in the right-click menu)
 
-Hoping this could be useful for some people out there ! don't hesitate to report bugs... you can also take a look at my website : [samytichadou.tumblr.com](samytichadou.tumblr.com) or [gumroad page](https://gumroad.com/tonton_)
+Hoping this could be useful for some people out there ! don't hesitate to report bugs... you can also take a look at my website : [https://samytichadou.tumblr.com](samytichadou.tumblr.com) or [gumroad page](https://gumroad.com/tonton_)
